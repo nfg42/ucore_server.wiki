@@ -5,13 +5,9 @@
 - People who want a **self-hosted home server** with more flexability then Proxmox or TrueNAS.
 - Anyone who prefers **standard Linux tooling** over custom vendor stacks
 
----
-
 ## Is this production-ready?
 ⚠ **No!** This project is **incomplete and under active development**.
 It’s experimental and intended for homelab enthusiasts right now.
-
----
 
 ## Why not use something else?
 
@@ -22,8 +18,6 @@ It’s experimental and intended for homelab enthusiasts right now.
 | **Unraid**              | Some closed-source, proprietary, and limited flexibility. |
 | **OpenMediaVault (OMV)** | Appliance-style NAS focus. Uses Kubernetes. Based on Debian. |
 | **Synology / QNAP**     | Closed appliance ecosystems with vendor lock-in. Container/VM support is limited and tied to vendor update cycles. |
-
----
 
 ## Why based on [PMS](https://perfectmediaserver.com/#what-is-pms-and-what-is-this-site-for)?
 
