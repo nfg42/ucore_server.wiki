@@ -1,4 +1,4 @@
-# Wiki Navigation
+# Navigation
 
 - [Home](Home.md)
 - [Quickstart](Quickstart.md)
