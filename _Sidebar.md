@@ -6,6 +6,5 @@
 - [FAQ](FAQ.md)
 - [Installation Guide](Installation-Guide.md)
 - [Storage](Storage.md)
-- [Service Configuration](Service-Configuration.md)
 - [Contributing](CONTRIBUTING.md)
 
