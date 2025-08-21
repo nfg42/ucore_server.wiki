@@ -21,6 +21,6 @@ It’s experimental and intended for homelab enthusiasts right now.
 
 ## Why based on [PMS](https://perfectmediaserver.com/#what-is-pms-and-what-is-this-site-for)?
 
-Perfect Media Server (PMS) isn’t a strict recipe. It’s a set of principles and best practices for building a flexible, self-hosted server. PMS provides a framework of ideas and proven tools that you can adapt to your own needs.  
+Perfect Media Server (PMS) is a set of principles and best practices for building a flexible, self-hosted server. PMS provides a framework of ideas and proven tools that you can adapt to your own needs.  
 
 The approach outlined by PMS has been shown to fully replace systems like Unraid, TrueNAS, or Synology while remaining more transparent and DIY-friendly. By following these principles, you don’t just copy a setup—you gain the understanding needed to design and operate your own "perfect media server".
